@@ -1,0 +1,10 @@
+.cache/
+*.cmd
+*.o
+*.o.d
+*.mod
+*.ko
+*.mod.c
+modules.order
+Module.symvers
+compile_commands.json

@@ -1,0 +1,14 @@
+CompileFlags:
+  Add: -Wno-unknown-warning-option
+  Remove: [
+    "-mpreferred-stack-boundary=*",
+    "-mindirect-branch=*",
+    "-mindirect-branch-register",
+    "-fno-allow-store-data-races",
+    "-fzero-init-padding-bits=*",
+    "-fdiagnostics-show-context=*",
+    "-fmin-function-alignment=*",
+    "-fconserve-stack",
+    "-mrecord-mcount"
+  ]
+  BuiltinHeaders: QueryDriver
