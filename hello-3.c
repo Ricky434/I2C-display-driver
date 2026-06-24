@@ -48,7 +48,7 @@ static int __init hello_3_init(void)
 {
 	int i;
 	pr_info("Hello, world 3\n=============\n");
-	pr_info("hello3_data is an integer: %hd\n", hello3_data);
+	pr_info("hello3_data is an integer: %d\n", hello3_data);
 	pr_info("myshort is a short integer: %hd\n", myshort);
 	pr_info("myint is an integer: %d\n", myint);
 	pr_info("mylong is a long integer: %ld\n", mylong);

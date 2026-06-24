@@ -3,6 +3,8 @@
  * you have read from the dev file
  */
 
+#define pr_fmt(fmt) "%s:%s: " fmt, KBUILD_MODNAME, __func__
+
 #include <linux/atomic.h>
 #include <linux/cdev.h>
 #include <linux/delay.h>
@@ -86,6 +88,8 @@ static void __exit chardev_exit(void)
 
     /* Unregister the device */
     unregister_chrdev(major, DEVICE_NAME);
+
+	pr_info("Removed char device /dev/%s\n", DEVICE_NAME);
 }
 
 /* Methods */
